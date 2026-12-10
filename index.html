@@ -37,6 +37,8 @@ a{color:inherit}
 .cta{display:inline-flex;align-items:center;gap:10px;background:var(--rose);color:#fff;font:700 17px "DM Sans",system-ui,sans-serif;padding:16px 26px;border-radius:14px;text-decoration:none;box-shadow:0 10px 30px #e8457c55;border:0;cursor:pointer;min-height:52px}
 .cta:hover{background:#d63a6d}.cta:focus-visible,.lang button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .free{font-size:13px;color:#d9b9c8;margin-top:12px}
+.calcl{display:inline-block;margin-top:14px;color:var(--gold);font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:10px 0}
+.calcty{background:var(--blush);border-radius:14px;padding:14px 16px;font-size:15px}.calcty a{color:var(--rose);font-weight:700}
 /* phone */
 .phone{justify-self:center;width:min(330px,88vw);background:#140611;border-radius:42px;padding:12px;box-shadow:0 30px 70px #0009,inset 0 0 0 2px #ffffff22;transform:rotate(2deg)}
 .scr{background:#fff;border-radius:32px;overflow:hidden;color:var(--ink)}
@@ -115,6 +117,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
     <p class="sub" data-t="sub"></p>
     <a class="cta" href="#form" data-t="cta"></a>
     <div class="free" data-t="free"></div>
+    <a class="calcl" href="quanto-cobrar.html?src=site" data-t="calc_l"></a>
   </div>
   <div class="phone" aria-hidden="true"><div class="scr">
     <div class="sbar"><small data-t="ph_t"></small><b>$1,160</b></div>
@@ -162,6 +165,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
   <div id="thanks" tabindex="-1">
     <h3 data-t="ty_h"></h3><p data-t="ty_p"></p>
     <div class="dl" id="dl"></div>
+    <p class="calcty" data-t="calc_ty"></p>
     <p data-t="ty_ig"></p>
     <div id="survey">
       <h4 data-t="sv_h"></h4>
@@ -196,6 +200,7 @@ const K = 'kit/';
 const T = {
 pt:{h1:'Saiba <em>quem te deve</em> e quanto você ganha de verdade.',
  sub:'Kit grátis para quem é dona do próprio schedule nos EUA: planilha "Quem me deve", 10 mensagens prontas para as clientes e a conta do seu ganho real por hora.',
+ calc_l:'💰 Não sabe quanto cobrar? Calcule seu preço mínimo, grátis →',calc_ty:'💰 Bônus: <a href="quanto-cobrar.html?src=kit">calcule quanto cobrar por casa</a>, com os seus custos e a média da sua região.',
  cta:'Quero o kit grátis',free:'Grátis · em português, espanhol e inglês · funciona no celular',
  ph_t:'Quem me deve',ph_l:'4 limpezas · 28 dias',ph_k:'1 limpeza',ph_msg:'Mensagem pronta',
  in_h:'O que vem no kit',in_p:'Feito para quem limpa casas por conta própria e cuida de tudo sozinha: agenda, cobrança e o dinheiro.',
@@ -230,6 +235,7 @@ pt:{h1:'Saiba <em>quem te deve</em> e quanto você ganha de verdade.',
  title:'Cleaning Queen · Kit grátis para donas de schedule'},
 es:{h1:'Sabe <em>quién te debe</em> y cuánto ganas de verdad.',
  sub:'Kit gratis para quienes limpian casas por su cuenta en EE.UU.: planilla "Quién me debe", 10 mensajes listos para tus clientas y la cuenta de tu ganancia real por hora.',
+ calc_l:'💰 ¿No sabes cuánto cobrar? Calcula tu precio mínimo, gratis →',calc_ty:'💰 Bono: <a href="quanto-cobrar.html?src=kit">calcula cuánto cobrar por casa</a>, con tus costos y el promedio de tu región.',
  cta:'Quiero el kit gratis',free:'Gratis · en español, inglés y portugués · funciona en el celular',
  ph_t:'Quién me debe',ph_l:'4 limpiezas · 28 días',ph_k:'1 limpieza',ph_msg:'Mensaje listo',
  in_h:'Qué trae el kit',in_p:'Hecho para quienes limpian casas por su cuenta y se encargan de todo solas: agenda, cobros y el dinero.',
@@ -264,6 +270,7 @@ es:{h1:'Sabe <em>quién te debe</em> y cuánto ganas de verdad.',
  title:'Cleaning Queen · Kit gratis para dueñas de su negocio de limpieza'},
 en:{h1:'Know <em>who owes you</em> and what you really make.',
  sub:'A free kit for house cleaners who run their own schedule in the US: a "Who owes me" sheet, 10 ready-to-send texts for your clients and the math on your real hourly pay.',
+ calc_l:'💰 Not sure what to charge? Get your minimum price, free →',calc_ty:'💰 Bonus: <a href="quanto-cobrar.html?src=kit">figure out what to charge per house</a>, from your costs and your area\'s average.',
  cta:'Get the free kit',free:'Free · in English, Spanish and Portuguese · works on your phone',
  ph_t:'Who owes me',ph_l:'4 cleanings · 28 days',ph_k:'1 cleaning',ph_msg:'Ready message',
  in_h:'What\'s in the kit',in_p:'Made for cleaners who work on their own and handle everything: schedule, payments and the money.',
@@ -340,7 +347,7 @@ const SV_ONLY=SRC.startsWith('ig-pesquisa')||location.hash==='#pesquisa';
 if(SV_ONLY){
   form.style.display='none';
   const ty=document.getElementById('thanks'); ty.style.display='block';
-  document.querySelectorAll('#thanks [data-t=ty_h],#thanks [data-t=ty_p],#dl,#thanks [data-t=ty_ig],#form [data-t=f_h],#form [data-t=f_p]').forEach(e=>e.style.display='none');
+  document.querySelectorAll('#thanks [data-t=ty_h],#thanks [data-t=ty_p],#dl,#thanks [data-t=ty_ig],#thanks [data-t=calc_ty],#form [data-t=f_h],#form [data-t=f_p]').forEach(e=>e.style.display='none');
   document.getElementById('survey').style.cssText='margin-top:0;border-top:0;padding-top:0';
   document.getElementById('sv_id').hidden=false;
   addEventListener('load',()=>document.getElementById('form').scrollIntoView());
