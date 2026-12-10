@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cleaning Queen · Kit grátis para donas de schedule</title>
+<meta name="description" content="Kit grátis: planilha Quem me deve, 10 mensagens prontas em inglês, espanhol e português e a conta do seu ganho real por hora.">
+<meta property="og:title" content="Kit grátis da Dona de Schedule · Cleaning Queen">
+<meta property="og:description" content="Saiba quem te deve e quanto você ganha de verdade. Planilha + 10 mensagens prontas.">
+<meta property="og:image" content="icon-1080.png">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm, direct, woman-to-woman · IDEA the owner's ledger finally adding up · PICTURE a phone showing "who owes me" with the $800 row in red
+   COLOUR plum ground, rose and gold accents · TYPE Playfair Display + DM Sans · LAYOUT one column on phone, hero split on desktop */
+:root{--plum:#3A1534;--plum2:#5b2352;--rose:#E8457C;--blush:#FDEBF1;--gold:#F2C35B;--ink:#2a0f25;--mut:#7A5A70;--line:#eadde5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 "DM Sans",system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+h1,h2{font-family:"Playfair Display",Georgia,serif;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* top */
+.top{background:var(--plum);color:#fbeef4}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Playfair Display",serif;font-size:21px;color:#fff;text-decoration:none}
+.brand img{width:38px;height:38px;border-radius:10px}
+.lang{display:flex;gap:4px;background:#ffffff14;border-radius:99px;padding:3px}
+.lang button{border:0;background:none;color:#f3dce7;font:700 13px "DM Sans",system-ui,sans-serif;padding:8px 11px;border-radius:99px;cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:#fff;color:var(--plum)}
+.hero{background:radial-gradient(110% 90% at 15% 0%,#7a2c6a 0%,var(--plum) 55%,#1f0a1b 100%);color:#fbeef4;padding:28px 0 56px}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,5.4vw,56px);color:#fff;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.sub{font-size:18px;color:#f1d6e3;max-width:540px;margin:18px 0 26px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--rose);color:#fff;font:700 17px "DM Sans",system-ui,sans-serif;padding:16px 26px;border-radius:14px;text-decoration:none;box-shadow:0 10px 30px #e8457c55;border:0;cursor:pointer;min-height:52px}
+.cta:hover{background:#d63a6d}.cta:focus-visible,.lang button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.free{font-size:13px;color:#d9b9c8;margin-top:12px}
+/* phone */
+.phone{justify-self:center;width:min(330px,88vw);background:#140611;border-radius:42px;padding:12px;box-shadow:0 30px 70px #0009,inset 0 0 0 2px #ffffff22;transform:rotate(2deg)}
+.scr{background:#fff;border-radius:32px;overflow:hidden;color:var(--ink)}
+.sbar{background:var(--plum);color:#fff;padding:18px 18px 14px}
+.sbar small{display:block;color:#e9c9d8;font-size:12px}
+.sbar b{font-family:"Playfair Display",serif;font-size:30px;color:var(--gold)}
+.row{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px}
+.row span{color:var(--mut);font-size:12px}.row strong{text-align:right}
+.row.late{background:#fdecec}.row.late strong{color:#b3261e}
+.pill{grid-column:1/-1;margin-top:6px;background:var(--blush);border-radius:12px;padding:9px 11px;font-size:12.5px;line-height:1.4}
+.pill i{font-style:normal;font-weight:700;color:var(--rose);display:block;font-size:11px;margin-bottom:2px}
+/* sections */
+.band{padding:56px 0}
+.band h2{font-size:clamp(28px,4vw,40px);color:var(--plum);text-wrap:balance;margin-bottom:10px}
+.lead{color:var(--mut);max-width:640px;margin:0 0 26px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:18px;padding:22px}
+.card .n{width:40px;height:40px;border-radius:12px;background:var(--blush);color:var(--rose);display:grid;place-items:center;font:800 18px "Playfair Display",serif;margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:18px;color:var(--plum)}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.story{background:var(--blush)}
+.sgrid{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.big{font:800 clamp(56px,10vw,96px)/1 "Playfair Display",serif;color:var(--rose)}
+.story p{font-size:18px;margin:0;max-width:640px}
+/* form */
+.formband{background:var(--plum);color:#fbeef4}
+.formband h2{color:#fff}.formband .lead{color:#e9c9d8}
+form{background:#fff;color:var(--ink);border-radius:22px;padding:26px;max-width:640px;box-shadow:0 20px 60px #0006}
+.f{margin-bottom:16px}
+label.t{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+input[type=text],input[type=tel],select{width:100%;font:16px "DM Sans",system-ui,sans-serif;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-height:48px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:12px;padding:10px 13px;cursor:pointer;font-size:15px;min-height:44px}
+.opts input{accent-color:var(--rose);width:18px;height:18px}
+.opts label:has(input:checked){border-color:var(--rose);background:var(--blush)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--mut);margin:6px 0 18px}
+.consent input{accent-color:var(--rose);width:20px;height:20px;margin-top:2px;flex:none}
+form .cta{width:100%;justify-content:center}
+.err{color:#b3261e;font-size:14px;margin:10px 0 0;min-height:1em}
+.priv{font-size:12.5px;color:var(--mut);margin:14px 0 0}
+/* thanks */
+#thanks{display:none;background:#fff;color:var(--ink);border-radius:22px;padding:28px;max-width:640px}
+#thanks h3{font:800 28px "Playfair Display",serif;color:var(--plum);margin:0 0 8px}
+.dl{display:grid;gap:10px;margin:18px 0}
+.dl a{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;font-weight:700;min-height:52px}
+.dl a span{color:var(--rose);font-size:13px;white-space:nowrap}
+.dl a:hover{border-color:var(--rose)}
+footer{padding:30px 0 40px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:820px){.hgrid{grid-template-columns:1fr}.phone{transform:none;margin-top:8px}.cards{grid-template-columns:1fr}.sgrid{grid-template-columns:1fr;gap:10px}}
+@media(max-width:480px){.two{grid-template-columns:1fr}form,#thanks{padding:20px}.brand span{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="brand" href="#"><img src="icon.svg" alt=""><span>Cleaning Queen</span></a>
+  <div class="lang" role="group" aria-label="Idioma"><button data-l="pt">PT</button><button data-l="es">ES</button><button data-l="en">EN</button></div>
+</div></header>
+
+<section class="hero"><div class="wrap hgrid">
+  <div>
+    <h1 data-t="h1"></h1>
+    <p class="sub" data-t="sub"></p>
+    <a class="cta" href="#form" data-t="cta"></a>
+    <div class="free" data-t="free"></div>
+  </div>
+  <div class="phone" aria-hidden="true"><div class="scr">
+    <div class="sbar"><small data-t="ph_t"></small><b>$1,160</b></div>
+    <div class="row late"><div>Linda Park<br><span data-t="ph_l"></span></div><strong>$800</strong>
+      <div class="pill"><i data-t="ph_msg"></i>Hi Linda! Just a friendly reminder: 4 cleanings are still open, total $800.00…</div></div>
+    <div class="row"><div>Karen Brown<br><span data-t="ph_k"></span></div><strong>$180</strong></div>
+    <div class="row"><div>María López<br><span data-t="ph_k"></span></div><strong>$180</strong>
+      <div class="pill"><i data-t="ph_msg"></i>¡Hola María! Un recordatorio amable: tengo 1 limpieza pendiente…</div></div>
+  </div></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2 data-t="in_h"></h2>
+  <p class="lead" data-t="in_p"></p>
+  <div class="cards">
+    <div class="card"><div class="n">1</div><h3 data-t="c1h"></h3><p data-t="c1p"></p></div>
+    <div class="card"><div class="n">2</div><h3 data-t="c2h"></h3><p data-t="c2p"></p></div>
+    <div class="card"><div class="n">3</div><h3 data-t="c3h"></h3><p data-t="c3p"></p></div>
+  </div>
+</div></section>
+
+<section class="band story"><div class="wrap sgrid">
+  <div class="big">$800</div>
+  <p data-t="story"></p>
+</div></section>
+
+<section class="band formband" id="form"><div class="wrap">
+  <h2 data-t="f_h"></h2>
+  <p class="lead" data-t="f_p"></p>
+  <form id="lead" novalidate>
+    <div class="two">
+      <div class="f"><label class="t" for="nome" data-t="l_name"></label><input type="text" id="nome" name="nome" autocomplete="given-name" required></div>
+      <div class="f"><label class="t" for="wa" data-t="l_wa"></label><input type="tel" id="wa" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(000) 000-0000" required></div>
+    </div>
+    <div class="f"><label class="t" for="cidade" data-t="l_city"></label><input type="text" id="cidade" name="cidade" autocomplete="address-level2" required></div>
+    <div class="f"><span class="t" style="display:block;font-weight:700;margin-bottom:6px" data-t="q1"></span><div class="opts" id="o_role"></div></div>
+    <div class="f"><span class="t" style="display:block;font-weight:700;margin-bottom:6px" data-t="q2"></span><div class="opts" id="o_houses"></div></div>
+    <div class="f"><span class="t" style="display:block;font-weight:700;margin-bottom:6px" data-t="q3"></span><div class="opts" id="o_ctrl"></div></div>
+    <div class="f"><span class="t" style="display:block;font-weight:700;margin-bottom:6px" data-t="q4"></span><div class="opts" id="o_talk"></div></div>
+    <label class="consent"><input type="checkbox" id="ok" required><span data-t="consent"></span></label>
+    <button class="cta" type="submit" data-t="send"></button>
+    <p class="err" id="err" role="alert"></p>
+    <p class="priv" data-t="priv"></p>
+  </form>
+  <div id="thanks" tabindex="-1">
+    <h3 data-t="ty_h"></h3><p data-t="ty_p"></p>
+    <div class="dl" id="dl"></div>
+    <p data-t="ty_ig"></p>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Cleaning Queen · cleaningqueen.app</span><span>Instagram <a href="https://www.instagram.com/cleaningqueen.app/">@cleaningqueen.app</a></span></div></footer>
+
+<script>
+{
+/* Onde os cadastros vão. Vazio = modo de teste (nada é enviado). Preencher quando a hospedagem estiver decidida. */
+const FORM = { action: '', map: {} };
+
+const K = 'kit/';
+const T = {
+pt:{h1:'Saiba <em>quem te deve</em> e quanto você ganha de verdade.',
+ sub:'Kit grátis para quem é dona do próprio schedule nos EUA: planilha "Quem me deve", 10 mensagens prontas para as clientes e a conta do seu ganho real por hora.',
+ cta:'Quero o kit grátis',free:'Grátis · em português, espanhol e inglês · funciona no celular',
+ ph_t:'Quem me deve',ph_l:'4 limpezas · 28 dias',ph_k:'1 limpeza',ph_msg:'Mensagem pronta',
+ in_h:'O que vem no kit',in_p:'Feito para quem limpa casas por conta própria e cuida de tudo sozinha: agenda, cobrança e o dinheiro.',
+ c1h:'Planilha "Quem me deve"',c1p:'Marque a limpeza e se pagou. Ela mostra quem está devendo, pinta de vermelho o atraso e escreve a cobrança no idioma da cliente.',
+ c2h:'10 mensagens prontas',c2p:'Cobrar, confirmar, remarcar, avisar atraso e aumentar preço, em inglês, espanhol e português. É copiar e mandar.',
+ c3h:'Quanto você ganha por hora',c3p:'Parece $50/h? Com estrada, gasolina, produtos e impostos, pode ser $27/h. A planilha faz a conta e diz o preço mínimo.',
+ story:'Foi o que uma cliente ficou devendo: 4 limpezas de $200, uma por semana, sem ninguém perceber. Com a planilha, ela aparece em vermelho no primeiro atraso.',
+ f_h:'Receba o kit grátis',f_p:'Responda 4 perguntas rápidas e baixe na hora. Elas nos ajudam a criar ferramentas que façam sentido para você.',
+ l_name:'Seu primeiro nome',l_wa:'WhatsApp',l_city:'Cidade e estado',
+ q1:'Você é:',r1:['Dona do schedule','Sócia','Helper','Outra'],
+ q2:'Quantas casas por semana?',r2:['1 a 5','6 a 10','11 a 20','Mais de 20'],
+ q3:'Como você controla quem já pagou?',r3:['Caderno','Planilha','Um app','De cabeça','Não controlo'],
+ q4:'Toparia uma conversa de 20 min para nos ajudar?',r4:['Sim','Não'],
+ consent:'Aceito receber o kit e novidades da Cleaning Queen por WhatsApp ou SMS. Posso sair quando quiser respondendo SAIR.',
+ send:'Baixar o kit grátis',priv:'Usamos seus dados só para mandar o kit e novidades da Cleaning Queen. Não vendemos nem compartilhamos com ninguém.',
+ e_req:'Preencha nome, WhatsApp, cidade e as 4 perguntas.',e_ok:'Marque a caixinha de aceite para receber o kit.',e_net:'Não conseguimos enviar. Confira a internet e tente de novo.',
+ ty_h:'Pronto! Seu kit está aqui 👑',ty_p:'Baixe os arquivos abaixo. A planilha abre no Excel, no Google Planilhas e no Numbers do iPhone.',
+ ty_ig:'Siga <a href="https://www.instagram.com/cleaningqueen.app/"><b>@cleaningqueen.app</b></a> para as próximas ferramentas. E se o kit te ajudar, mande este link para uma amiga.',
+ dl:[['Guia em PDF (português)','guia-kit-dona-de-schedule-cleaning-queen.pdf'],['Planilha "Quem me deve"','planilha-quem-me-deve-cleaning-queen.xlsx'],['Versão em espanhol (guia)','guia-kit-duena-de-su-negocio-cleaning-queen-es.pdf'],['English version (guide)','independent-cleaner-kit-guide-cleaning-queen-en.pdf']],
+ title:'Cleaning Queen · Kit grátis para donas de schedule'},
+es:{h1:'Sabe <em>quién te debe</em> y cuánto ganas de verdad.',
+ sub:'Kit gratis para quienes limpian casas por su cuenta en EE.UU.: planilla "Quién me debe", 10 mensajes listos para tus clientas y la cuenta de tu ganancia real por hora.',
+ cta:'Quiero el kit gratis',free:'Gratis · en español, inglés y portugués · funciona en el celular',
+ ph_t:'Quién me debe',ph_l:'4 limpiezas · 28 días',ph_k:'1 limpieza',ph_msg:'Mensaje listo',
+ in_h:'Qué trae el kit',in_p:'Hecho para quienes limpian casas por su cuenta y se encargan de todo solas: agenda, cobros y el dinero.',
+ c1h:'Planilla "Quién me debe"',c1p:'Anota la limpieza y si pagó. Te muestra quién debe, pinta de rojo lo atrasado y escribe el cobro en el idioma de la clienta.',
+ c2h:'10 mensajes listos',c2p:'Cobrar, confirmar, reprogramar, avisar que llegas tarde y subir el precio, en inglés, español y portugués. Solo copias y mandas.',
+ c3h:'Cuánto ganas por hora',c3p:'¿Parece $50/h? Con manejo, gasolina, productos e impuestos, puede ser $27/h. La planilla hace la cuenta y te dice el precio mínimo.',
+ story:'Es lo que una clienta quedó debiendo: 4 limpiezas de $200, una por semana, sin que nadie se diera cuenta. Con la planilla, aparece en rojo desde el primer atraso.',
+ f_h:'Recibe el kit gratis',f_p:'Responde 4 preguntas rápidas y descárgalo al instante. Nos ayudan a crear herramientas que tengan sentido para ti.',
+ l_name:'Tu primer nombre',l_wa:'WhatsApp',l_city:'Ciudad y estado',
+ q1:'Tú eres:',r1:['Dueña del negocio','Socia','Ayudante (helper)','Otra'],
+ q2:'¿Cuántas casas por semana?',r2:['1 a 5','6 a 10','11 a 20','Más de 20'],
+ q3:'¿Cómo controlas quién ya pagó?',r3:['Cuaderno','Planilla','Una app','De memoria','No lo controlo'],
+ q4:'¿Aceptarías una conversación de 20 min para ayudarnos?',r4:['Sí','No'],
+ consent:'Acepto recibir el kit y novedades de Cleaning Queen por WhatsApp o SMS. Puedo salirme cuando quiera respondiendo SALIR.',
+ send:'Descargar el kit gratis',priv:'Usamos tus datos solo para mandarte el kit y novedades de Cleaning Queen. No los vendemos ni los compartimos con nadie.',
+ e_req:'Completa nombre, WhatsApp, ciudad y las 4 preguntas.',e_ok:'Marca la casilla de aceptación para recibir el kit.',e_net:'No pudimos enviar. Revisa tu internet e intenta de nuevo.',
+ ty_h:'¡Listo! Aquí está tu kit 👑',ty_p:'Descarga los archivos abajo. La planilla abre en Excel, Google Sheets y Numbers del iPhone.',
+ ty_ig:'Sigue a <a href="https://www.instagram.com/cleaningqueen.app/"><b>@cleaningqueen.app</b></a> para las próximas herramientas. Y si el kit te ayuda, mándale este enlace a una amiga.',
+ dl:[['Guía en PDF (español)','guia-kit-duena-de-su-negocio-cleaning-queen-es.pdf'],['Planilla "Quién me debe"','planilla-quien-me-debe-cleaning-queen.xlsx'],['English version (guide)','independent-cleaner-kit-guide-cleaning-queen-en.pdf'],['Versão em português (guia)','guia-kit-dona-de-schedule-cleaning-queen.pdf']],
+ title:'Cleaning Queen · Kit gratis para dueñas de su negocio de limpieza'},
+en:{h1:'Know <em>who owes you</em> and what you really make.',
+ sub:'A free kit for house cleaners who run their own schedule in the US: a "Who owes me" sheet, 10 ready-to-send texts for your clients and the math on your real hourly pay.',
+ cta:'Get the free kit',free:'Free · in English, Spanish and Portuguese · works on your phone',
+ ph_t:'Who owes me',ph_l:'4 cleanings · 28 days',ph_k:'1 cleaning',ph_msg:'Ready message',
+ in_h:'What\'s in the kit',in_p:'Made for cleaners who work on their own and handle everything: schedule, payments and the money.',
+ c1h:'"Who owes me" sheet',c1p:'Log the cleaning and whether she paid. It shows who owes you, turns late payments red and writes the reminder in the client\'s language.',
+ c2h:'10 ready-to-send texts',c2p:'Collect, confirm, reschedule, say you\'re running late and raise prices, in English, Spanish and Portuguese. Just copy and send.',
+ c3h:'Your real hourly pay',c3p:'Looks like $50/h? After driving, gas, products and taxes it may be $27/h. The sheet does the math and gives you a minimum price.',
+ story:'That\'s what one client ended up owing: 4 cleanings at $200, once a week, and nobody noticed. In the sheet, she turns red at the first late payment.',
+ f_h:'Get the free kit',f_p:'Answer 4 quick questions and download it right away. Your answers help us build tools that make sense for you.',
+ l_name:'Your first name',l_wa:'WhatsApp / phone',l_city:'City and state',
+ q1:'You are:',r1:['Business owner','Partner','Helper','Other'],
+ q2:'How many houses a week?',r2:['1 to 5','6 to 10','11 to 20','More than 20'],
+ q3:'How do you track who has paid?',r3:['Notebook','Spreadsheet','An app','In my head','I don\'t'],
+ q4:'Would you do a 20-min chat to help us?',r4:['Yes','No'],
+ consent:'I agree to receive the kit and Cleaning Queen updates by WhatsApp or text. I can opt out anytime by replying STOP.',
+ send:'Download the free kit',priv:'We only use your info to send you the kit and Cleaning Queen updates. We never sell or share it.',
+ e_req:'Please fill in name, phone, city and the 4 questions.',e_ok:'Check the consent box to get the kit.',e_net:'We couldn\'t send it. Check your connection and try again.',
+ ty_h:'Done! Here\'s your kit 👑',ty_p:'Download the files below. The sheet opens in Excel, Google Sheets and Numbers on iPhone.',
+ ty_ig:'Follow <a href="https://www.instagram.com/cleaningqueen.app/"><b>@cleaningqueen.app</b></a> for the next tools. If the kit helps, send this link to a friend.',
+ dl:[['PDF guide (English)','independent-cleaner-kit-guide-cleaning-queen-en.pdf'],['"Who owes me" sheet','who-owes-me-sheet-cleaning-queen.xlsx'],['Versión en español (guía)','guia-kit-duena-de-su-negocio-cleaning-queen-es.pdf'],['Versão em português (guia)','guia-kit-dona-de-schedule-cleaning-queen.pdf']],
+ title:'Cleaning Queen · Free kit for independent house cleaners'}};
+const OPTS = [['o_role','r1','perfil'],['o_houses','r2','casas'],['o_ctrl','r3','controle'],['o_talk','r4','entrevista']];
+let lang = 'pt';
+function setLang(l){
+  lang = T[l] ? l : 'pt'; const t = T[lang];
+  document.documentElement.lang = {pt:'pt-BR',es:'es',en:'en'}[lang]; document.title = t.title;
+  document.querySelectorAll('[data-t]').forEach(e=>{const v=t[e.dataset.t]; if(v!==undefined) e.innerHTML=v;});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.l===lang));
+  OPTS.forEach(([id,key,name])=>{
+    const box=document.getElementById(id), prev=box.querySelector('input:checked'), idx=prev?+prev.value:-1;
+    box.innerHTML=t[key].map((o,i)=>`<label><input type="radio" name="${name}" value="${i}"${i===idx?' checked':''}>${o}</label>`).join('');
+  });
+  document.getElementById('dl').innerHTML=t.dl.map(([n,f])=>`<a href="${K}${f}" download><b>${n}</b><span>${f.endsWith('.pdf')?'PDF':'Excel'} ↓</span></a>`).join('');
+  try{localStorage.setItem('cq_lang',lang)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+let start='pt';
+try{ const s=localStorage.getItem('cq_lang'); const q=new URLSearchParams(location.search).get('lang');
+  start = q || s || ((navigator.language||'').toLowerCase().startsWith('es')?'es':(navigator.language||'').toLowerCase().startsWith('en')?'en':'pt'); }catch(e){}
+setLang(start);
+
+const form=document.getElementById('lead'), err=document.getElementById('err');
+form.addEventListener('submit', async ev=>{
+  ev.preventDefault(); const t=T[lang]; err.textContent='';
+  const v=id=>document.getElementById(id).value.trim();
+  const pick=n=>{const c=form.querySelector(`input[name=${n}]:checked`); return c?T[lang][OPTS.find(o=>o[2]===n)[1]][+c.value]:''};
+  const data={nome:v('nome'),whatsapp:v('wa'),cidade:v('cidade'),perfil:pick('perfil'),casas:pick('casas'),controle:pick('controle'),entrevista:pick('entrevista'),idioma:lang,origem:new URLSearchParams(location.search).get('src')||'direto',data:new Date().toLocaleString('en-US')};
+  if(!data.nome||data.whatsapp.replace(/\D/g,'').length<10||!data.cidade||!data.perfil||!data.casas||!data.controle||!data.entrevista){err.textContent=t.e_req;return;}
+  if(!document.getElementById('ok').checked){err.textContent=t.e_ok;return;}
+  const btn=form.querySelector('button[type=submit]'); btn.disabled=true;
+  try{
+    if(FORM.action){
+      const fd=new FormData(); for(const k in data){ if(FORM.map[k]) fd.append(FORM.map[k], data[k]); }
+      await fetch(FORM.action,{method:'POST',mode:'no-cors',body:fd});
+    } else { console.info('[modo teste] cadastro não enviado', data); }
+    form.style.display='none'; const ty=document.getElementById('thanks'); ty.style.display='block'; ty.focus();
+  }catch(e){ err.textContent=t.e_net; btn.disabled=false; }
+});
+}
+</script>
+</body>
+</html>
