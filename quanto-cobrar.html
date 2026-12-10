@@ -160,7 +160,7 @@ pt:{h1:'Quanto cobrar <em>por casa?</em>',sub:'Responda em 1 minuto e veja o seu
  src:'Fonte da média: U.S. Bureau of Labor Statistics, OEWS maio/2025, "Maids and Housekeeping Cleaners" (salário de quem é empregada, não preço de serviço).',
  s4:'4 · MANDAR',c4:'Mensagem pronta para a cliente',c4h:'Em inglês. Troque o que está destacado.',copy:'Copiar mensagem',copied:'Copiado! ✓',kit:'Pegar o kit grátis',
  disc:'Estimativa para te ajudar a decidir, não é tabela de preço nem conselho financeiro. O tempo de cada casa varia: use o seu.',
- trl:'O que diz: '},
+ trl:'O que diz: ',title:'Cleaning Queen · Quanto cobrar por casa'},
 es:{h1:'¿Cuánto cobrar <em>por casa?</em>',sub:'Responde en 1 minuto y mira tu precio mínimo, hecho con TUS costos, y cómo se compara con tu región.',
  s1:'1 · LA CASA',c1:'Sobre la casa',c1h:'Lo que te contó la clienta.',l_zip:'Código postal (ZIP)',l_st:'Estado',l_bed:'Cuartos',l_bath:'Baños',
  l_type:'Tipo de limpieza',type:['Recurrente','Profunda (deep / primera vez)','Mudanza (move in/out)'],l_freq:'¿Cada cuánto?',freq:['Semanal','Cada 2 semanas','Mensual','Una sola vez'],
@@ -175,7 +175,7 @@ es:{h1:'¿Cuánto cobrar <em>por casa?</em>',sub:'Responde en 1 minuto y mira tu
  src:'Fuente del promedio: U.S. Bureau of Labor Statistics, OEWS mayo/2025, "Maids and Housekeeping Cleaners" (sueldo de quien es empleada, no precio de servicio).',
  s4:'4 · ENVIAR',c4:'Mensaje listo para la clienta',c4h:'En inglés. Cambia lo resaltado.',copy:'Copiar mensaje',copied:'¡Copiado! ✓',kit:'Pedir el kit gratis',
  disc:'Estimado para ayudarte a decidir, no es tabla de precios ni consejo financiero. El tiempo de cada casa varía: usa el tuyo.',
- trl:'Qué dice: '},
+ trl:'Qué dice: ',title:'Cleaning Queen · Cuánto cobrar por casa'},
 en:{h1:'How much to charge <em>per house?</em>',sub:'Answer in 1 minute and see your minimum price, built from YOUR costs, and how it compares with your area.',
  s1:'1 · THE HOUSE',c1:'About the house',c1h:'What the client told you.',l_zip:'ZIP code',l_st:'State',l_bed:'Bedrooms',l_bath:'Bathrooms',
  l_type:'Type of cleaning',type:['Recurring','Deep (first time)','Move in/out'],l_freq:'How often?',freq:['Weekly','Every 2 weeks','Monthly','One time'],
@@ -190,7 +190,7 @@ en:{h1:'How much to charge <em>per house?</em>',sub:'Answer in 1 minute and see 
  src:'Average source: U.S. Bureau of Labor Statistics, OEWS May 2025, "Maids and Housekeeping Cleaners" (employee wages, not service prices).',
  s4:'4 · SEND',c4:'Ready message for the client',c4h:'Change the highlighted parts.',copy:'Copy message',copied:'Copied! ✓',kit:'Get the free kit',
  disc:'An estimate to help you decide, not a price list or financial advice. Every house takes a different time: use yours.',
- trl:''}};
+ trl:'',title:'Cleaning Queen · How much to charge per house'}};
 const MSG={
  en:(bd,ba,f,typ,p)=>typ===0
   ? `Hi [Name]! Thank you for reaching out 😊 For your ${bd}-bedroom, ${ba}-bathroom home, ${f} cleaning is $${p} per visit. I'd love to take care of your home — just let me know which day works best!`
@@ -242,7 +242,7 @@ function calc(){
 }
 function setLang(l){
   lang=T[l]?l:'pt'; const t=T[lang];
-  document.documentElement.lang={pt:'pt-BR',es:'es',en:'en'}[lang];
+  document.documentElement.lang={pt:'pt-BR',es:'es',en:'en'}[lang]; document.title=t.title;
   document.querySelectorAll('[data-t]').forEach(e=>{const v=t[e.dataset.t]; if(typeof v==='string') e.innerHTML=v;});
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
   radios('o_type','type',t.type,0); radios('o_freq','freq',t.freq,1); radios('o_pet','pet',t.pet,0);
