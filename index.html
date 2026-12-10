@@ -166,11 +166,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
     <div id="survey">
       <h4 data-t="sv_h"></h4>
       <p class="hint" data-t="sv_p"></p>
+      <div id="sv_id" hidden>
+        <p style="font-weight:700;margin:0 0 4px" data-t="sv_idh"></p>
+        <p class="hint" data-t="sv_idp"></p>
+        <div class="two">
+          <div class="f"><label class="t" for="sv_nome" data-t="l_name"></label><input type="text" id="sv_nome" autocomplete="given-name"></div>
+          <div class="f"><label class="t" for="sv_wa" data-t="l_wa"></label><input type="tel" id="sv_wa" autocomplete="tel" inputmode="tel" placeholder="(000) 000-0000"></div>
+        </div>
+        <label class="consent"><input type="checkbox" id="sv_ok"><span data-t="sv_c"></span></label>
+      </div>
       <div id="sv_qs"></div>
       <button class="cta" type="button" id="sv_send" data-t="sv_send"></button>
       <p class="err" id="sv_err" role="alert"></p>
     </div>
     <div id="sv_done" tabindex="-1" data-t="sv_ok"></div>
+    <p id="sv_kit" hidden data-t="sv_kit"></p>
   </div>
 </div></section>
 
@@ -210,6 +220,10 @@ pt:{h1:'Saiba <em>quem te deve</em> e quanto você ganha de verdade.',
  sv_send:"Enviar respostas",
  sv_ok:"Obrigada! Suas respostas já chegaram. 💜",
  sv_e:"Responda pelo menos uma pergunta.",
+ sv_idh:"Quer entrar na lista pra ver primeiro?",sv_idp:"Deixe seu nome e WhatsApp (opcional). Sem isso, suas respostas chegam do mesmo jeito.",
+ sv_c:"Aceito receber o aviso e novidades da Cleaning Queen por WhatsApp ou SMS. Posso sair quando quiser respondendo SAIR.",
+ sv_e2:"Para entrar na lista, confira o WhatsApp e marque a caixinha. Ou apague o WhatsApp para responder sem entrar.",
+ sv_kit:'Ainda não tem o kit grátis? <a href="./#form"><b>Pegue aqui</b></a>.',
  sv_multi:"(pode marcar várias)",
  sv_opt:"(opcional)",
  sq:[["Como suas clientes te pagam?", 1, ["Zelle", "Dinheiro", "Cheque", "Venmo / Cash App", "Cartão"]], ["Como a cliente marca ou remarca hoje?", 0, ["Mensagem / WhatsApp", "Ligação", "Dia fixo, nunca muda", "Por um app"]], ["Você trabalha com helper?", 0, ["Sozinha", "1 helper", "2 a 3", "4 ou mais"]], ["Que tipo de limpeza você mais faz?", 0, ["Casa recorrente", "Airbnb / temporada", "Mudança (move-in/out)", "Escritório"]], ["De onde vêm suas clientes novas?", 1, ["Indicação", "Grupos de Facebook", "Nextdoor", "Thumbtack / Angi", "Instagram"]], ["Seu celular é:", 0, ["iPhone", "Android"]], ["Se um app cuidasse da gestão da sua empresa (agenda, clientes, cobrança, lembretes e quanto entra e quanto sobra), quanto você pagaria por mês?", 0, ["$20", "$30", "$40", "$50 ou mais", "Só se fosse grátis"]], ["Qual foi a maior dor de cabeça do seu trabalho este mês?", 2, []]],
@@ -241,6 +255,10 @@ es:{h1:'Sabe <em>quién te debe</em> y cuánto ganas de verdad.',
  sv_ok:"¡Gracias! Tus respuestas ya llegaron. 💜",
  sv_e:"Responde al menos una pregunta.",
  sv_multi:"(puedes marcar varias)",
+ sv_idh:"¿Quieres entrar en la lista para verlo primero?",sv_idp:"Deja tu nombre y WhatsApp (opcional). Sin eso, tus respuestas llegan igual.",
+ sv_c:"Acepto recibir el aviso y novedades de Cleaning Queen por WhatsApp o SMS. Puedo salirme cuando quiera respondiendo SALIR.",
+ sv_e2:"Para entrar en la lista, revisa el WhatsApp y marca la casilla. O borra el WhatsApp para responder sin entrar.",
+ sv_kit:'¿Todavía no tienes el kit gratis? <a href="./#form"><b>Pídelo aquí</b></a>.',
  sv_opt:"(opcional)",
  sq:[["¿Cómo te pagan tus clientas?", 1, ["Zelle", "Efectivo", "Cheque", "Venmo / Cash App", "Tarjeta"]], ["¿Cómo agenda o cambia la cita tu clienta hoy?", 0, ["Mensaje / WhatsApp", "Llamada", "Día fijo, nunca cambia", "Por una app"]], ["¿Trabajas con ayudante (helper)?", 0, ["Sola", "1 ayudante", "2 a 3", "4 o más"]], ["¿Qué tipo de limpieza haces más?", 0, ["Casa recurrente", "Airbnb / temporada", "Mudanza (move-in/out)", "Oficina"]], ["¿De dónde vienen tus clientas nuevas?", 1, ["Recomendación", "Grupos de Facebook", "Nextdoor", "Thumbtack / Angi", "Instagram"]], ["Tu celular es:", 0, ["iPhone", "Android"]], ["Si una app manejara tu negocio (agenda, clientas, cobros, recordatorios y cuánto entra y cuánto te queda), ¿cuánto pagarías al mes?", 0, ["$20", "$30", "$40", "$50 o más", "Solo si fuera gratis"]], ["¿Cuál fue el mayor dolor de cabeza de tu trabajo este mes?", 2, []]],
  title:'Cleaning Queen · Kit gratis para dueñas de su negocio de limpieza'},
@@ -271,6 +289,10 @@ en:{h1:'Know <em>who owes you</em> and what you really make.',
  sv_ok:"Thank you! We got your answers. 💜",
  sv_e:"Please answer at least one question.",
  sv_multi:"(pick all that apply)",
+ sv_idh:"Want to be on the early-access list?",sv_idp:"Leave your name and phone (optional). Your answers count either way.",
+ sv_c:"I agree to receive the heads-up and Cleaning Queen updates by WhatsApp or text. I can opt out anytime by replying STOP.",
+ sv_e2:"To join the list, check the phone number and the box. Or clear the phone to answer without joining.",
+ sv_kit:'Don\'t have the free kit yet? <a href="./#form"><b>Get it here</b></a>.',
  sv_opt:"(optional)",
  sq:[["How do your clients pay you?", 1, ["Zelle", "Cash", "Check", "Venmo / Cash App", "Card"]], ["How do clients book or reschedule today?", 0, ["Text / WhatsApp", "Phone call", "Fixed day, never changes", "Through an app"]], ["Do you work with helpers?", 0, ["Just me", "1 helper", "2 to 3", "4 or more"]], ["What kind of cleaning do you do most?", 0, ["Recurring homes", "Airbnb / vacation rentals", "Move-in / move-out", "Offices"]], ["Where do your new clients come from?", 1, ["Referrals", "Facebook groups", "Nextdoor", "Thumbtack / Angi", "Instagram"]], ["Your phone is:", 0, ["iPhone", "Android"]], ["If an app ran the business side for you (schedule, clients, payments, reminders and what comes in vs. what you keep), how much would you pay per month?", 0, ["$20", "$30", "$40", "$50 or more", "Only if it were free"]], ["What was the biggest headache in your work this month?", 2, []]],
  title:'Cleaning Queen · Free kit for independent house cleaners'}};
@@ -311,6 +333,18 @@ setLang(start);
 
 const form=document.getElementById('lead'), err=document.getElementById('err');
 let lead=null;
+/* Link direto pra pesquisa (Instagram): cleaningqueen.app/?src=ig-pesquisa  (ou #pesquisa).
+   Pula o cadastro; nome/WhatsApp ficam opcionais dentro da pesquisa. */
+const SRC=new URLSearchParams(location.search).get('src')||'';
+const SV_ONLY=SRC.startsWith('ig-pesquisa')||location.hash==='#pesquisa';
+if(SV_ONLY){
+  form.style.display='none';
+  const ty=document.getElementById('thanks'); ty.style.display='block';
+  document.querySelectorAll('#thanks [data-t=ty_h],#thanks [data-t=ty_p],#dl,#thanks [data-t=ty_ig],#form [data-t=f_h],#form [data-t=f_p]').forEach(e=>e.style.display='none');
+  document.getElementById('survey').style.cssText='margin-top:0;border-top:0;padding-top:0';
+  document.getElementById('sv_id').hidden=false;
+  addEventListener('load',()=>document.getElementById('form').scrollIntoView());
+}
 async function send(data){
   if(FORM.action){
     const fd=new FormData(); for(const k in data){ if(FORM.map[k] && data[k]) fd.append(FORM.map[k], data[k]); }
@@ -339,10 +373,17 @@ document.getElementById('sv_send').addEventListener('click', async ()=>{
     ans[name]=[...box.querySelectorAll(`input[name=${name}]:checked`)].map(i=>opts[+i.value]).join('; ');
   });
   if(!Object.values(ans).some(Boolean)){ se.textContent=t.sv_e; return; }
+  let who={nome:lead&&lead.nome,whatsapp:lead&&lead.whatsapp,origem:lead&&lead.origem};
+  if(SV_ONLY){
+    const wa=document.getElementById('sv_wa').value.trim();
+    if(wa && (wa.replace(/\D/g,'').length<10 || !document.getElementById('sv_ok').checked)){ se.textContent=t.sv_e2; return; }
+    who={nome:document.getElementById('sv_nome').value.trim(),whatsapp:wa,origem:SRC||'pesquisa'};
+  }
   const b=document.getElementById('sv_send'); b.disabled=true;
   try{
-    await send(Object.assign({nome:lead&&lead.nome,whatsapp:lead&&lead.whatsapp,idioma:lang,origem:lead&&lead.origem,data:new Date().toLocaleString('en-US'),etapa:'pesquisa'},ans));
+    await send(Object.assign({nome:who.nome,whatsapp:who.whatsapp,idioma:lang,origem:who.origem,data:new Date().toLocaleString('en-US'),etapa:'pesquisa'},ans));
     document.getElementById('survey').style.display='none'; const d=document.getElementById('sv_done'); d.style.display='block'; d.focus();
+    if(SV_ONLY) document.getElementById('sv_kit').hidden=false;
   }catch(e){ se.textContent=t.e_net; b.disabled=false; }
 });
 }
